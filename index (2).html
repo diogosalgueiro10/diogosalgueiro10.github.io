@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfólio Diogo Salgueiro</title>
+<meta name="claude:search" content="Portfólio pessoal de um analista de media e informação, a preto e branco. Abre com uma capa de ecrã inteiro com a palavra PORTFÓLIO em letras gigantes sobre um retrato, que se desfaz ao fazer scroll. Segue-se a apresentação, os projetos um a um, uma galeria de conteúdos e os contactos. Estilo de portfolio site ou CV online.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%23000%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-family=%27Arial Black,Arial,sans-serif%27 font-weight=%27900%27 font-size=%2730%27 text-anchor=%27middle%27 fill=%27%23f4f4f2%27%3EDS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&family=Inter+Tight:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--k:#000;--w:#f4f4f2;--g:#9a9a9a;--g2:#1c1c1c;--d:'Anton',Impact,sans-serif;--t:'Inter Tight','Inter',system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--k);color:var(--w)}
+body{font:16px/1.6 'Inter',system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(64px,10vw,140px);padding-inline:max(5vw,18px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.rv{animation:none}.rv.on{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}}
+html,body,a,button,*{cursor:url("data:image/png;base64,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") 13 13,auto;cursor:-webkit-image-set(url("data:image/png;base64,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") 1x,url("data:image/png;base64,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") 2x) 13 13,auto;cursor:image-set(url("data:image/png;base64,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") 1x,url("data:image/png;base64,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") 2x) 13 13,auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#hero{height:230vh;position:relative}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;--p:0;background:#000}
+.photo{position:absolute;left:50%;bottom:0;height:94%;width:auto;max-width:none;transform:translateX(-50%) scale(calc(1 + var(--p)*.15));transform-origin:50% 70%;opacity:calc(1 - var(--p)*1.3);animation:fade 1.4s .9s both}
+@keyframes fade{from{opacity:0;filter:blur(8px)}}
+.word{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;margin:0;font:400 clamp(84px,19.5vw,360px)/.86 var(--d);letter-spacing:.01em;color:var(--w);transform:scale(calc(1 + var(--p)*1.6));opacity:calc(1 - (var(--p) - .45)*2.4);pointer-events:none}
+.word span{display:inline-block;overflow:hidden;padding-top:.2em;margin-top:-.14em}
+.word i{display:inline-block;font-style:normal;animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+.word .o i{color:transparent;-webkit-text-stroke:2px var(--w)}
+@keyframes up{from{transform:translateY(105%)}}
+.c{position:absolute;font-size:15px;color:#d8d8d6;opacity:calc(1 - var(--p)*3);animation:fade 1s 1.4s both}
+.c1{top:5vh;left:max(5vw,18px)}.c2{top:5vh;right:max(5vw,18px)}.c3{bottom:5vh;left:max(5vw,18px)}.c4{bottom:5vh;right:max(5vw,18px);text-align:right}
+.c2 svg{display:block;width:90px}
+.hint{position:absolute;left:50%;bottom:3vh;transform:translateX(-50%);font-size:13px;color:var(--g);opacity:calc(1 - var(--p)*6)}
+@media(max-width:640px){.c{font-size:13px}.c4{max-width:none}.photo{height:78%}.hint{display:none}}
+</style>
+<section id="hero" aria-label="Capa">
+  <div class="stage" id="stage">
+    <img class="photo" src="foto.jpg" alt="Retrato de Diogo Salgueiro">
+    <h1 class="word" aria-label="Portfólio">
+      <span><i style="animation-delay:.05s">P</i></span><span><i style="animation-delay:.12s">O</i></span><span><i style="animation-delay:.19s">R</i></span><span class="o"><i style="animation-delay:.26s">T</i></span><span class="o"><i style="animation-delay:.33s">F</i></span><span><i style="animation-delay:.40s">Ó</i></span><span><i style="animation-delay:.47s">L</i></span><span><i style="animation-delay:.54s">I</i></span><span><i style="animation-delay:.61s">O</i></span>
+    </h1>
+    <div class="c c1">Analista de Media e Informação</div>
+    <div class="c c2" aria-hidden="true"><svg viewBox="0 0 90 14" fill="none" stroke="#d8d8d6" stroke-width="1.5"><path d="M0 7h88M81 1l7 6-7 6"/></svg></div>
+    <div class="c c3">Diogo Salgueiro</div>
+    <a class="c c4 li sm" href="https://www.linkedin.com/in/diogo-salgueiro-8748a4344/" aria-label="Perfil de LinkedIn de Diogo Salgueiro"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.75v5.6h-4v-4.96c0-1.18-.02-2.7-1.7-2.7-1.7 0-1.96 1.28-1.96 2.6v5.06h-4z"/></svg></a>
+    <div class="hint">Desce para continuar</div>
+  </div>
+</section>
+
+<style>
+#sobre{background:var(--w);color:#0b0b0b}
+.lead{font:600 clamp(30px,4.6vw,64px)/1.08 var(--t);letter-spacing:-.025em;margin:0 0 clamp(40px,6vw,80px);max-width:17ch}
+.lead em{font-style:normal;color:#8a8a8a}
+.bio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,80px);align-items:start}
+.bio p{margin:0;font-size:17px;color:#2a2a2a;max-width:60ch}
+.facts{display:grid;gap:0;border-top:1px solid #0b0b0b}
+.facts>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:18px 0;border-bottom:1px solid #cfcfcc}
+.facts b{font:600 18px/1.3 var(--t)}.facts span{display:block;font-size:15px;color:#555}.facts small{font-size:14px;color:#555;white-space:nowrap}
+@media(max-width:760px){.bio{grid-template-columns:1fr}}
+</style>
+<section id="sobre" class="band">
+  <div class="wrap">
+    <p class="lead rv">Transformo o fluxo diário de notícias em informação fiável <em>e crio as ferramentas que tornam isso mais rápido.</em></p>
+    <div class="bio">
+      <p class="rv">Sou licenciado em Comunicação e Multimédia e trabalho em Media Intelligence, onde pesquiso, valido e analiso notícias, monitorizo os media e contribuo para newsletters. Sou rigoroso e proativo: quando vejo uma forma de melhorar o trabalho da equipa, crio ferramentas digitais com IA que o tornam mais rápido e fiável. Interesso-me pela comunicação, pelo jornalismo, pelas redes sociais e pelo design gráfico. O desporto sempre fez parte da minha vida.</p>
+      <div class="facts rv">
+        <div><div><b>Invisible Meaning</b><span>Analista de Informação / Notícias</span></div><small>2025 – hoje</small></div>
+        <div><div><b>Miguel Carneiro</b><span>Gestor de Redes Sociais, freelancer</span></div><small>2025 – hoje</small></div>
+        <div><div><b>Universidade Lusíada de Lisboa</b><span>Licenciatura em Comunicação e Multimédia</span></div><small>2021 – 2024</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+#projetos{background:var(--k)}
+.big{font:400 clamp(72px,15vw,230px)/.86 var(--d);margin:0 0 clamp(48px,7vw,100px);letter-spacing:.005em}
+.big .o{color:transparent;-webkit-text-stroke:2px var(--w)}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,80px);align-items:center;padding-block:clamp(40px,6vw,90px);border-top:1px solid #2c2c2c}
+.proj:nth-of-type(even) .media{order:-1}
+.kind{font-size:14px;color:var(--g);margin:0 0 14px}
+.proj h3{font:600 clamp(30px,3.6vw,48px)/1.05 var(--t);letter-spacing:-.02em;margin:0 0 20px}
+.proj p{margin:0 0 14px;color:#c9c9c7;max-width:56ch}
+.proj p b{color:var(--w);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tags span{font-size:13px;border:1px solid #444;border-radius:99px;padding:6px 14px;color:#ddd}
+.media{transform:translateY(calc(var(--o,0)*-60px));will-change:transform}
+.shot{border-radius:8px;overflow:hidden;border:1px solid #333;background:#111;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.shot i{display:flex;gap:6px;padding:10px 12px;background:#1b1b1b;border-bottom:1px solid #2c2c2c}.shot i::before{content:"";width:9px;height:9px;border-radius:50%;background:#555;box-shadow:15px 0 #555,30px 0 #555}
+.shot img{display:block;width:100%;height:auto}
+.slot{aspect-ratio:4/3;background:linear-gradient(160deg,#1e1e1e,#0f0f0f);border:1px solid #2e2e2e;border-radius:6px;display:grid;place-items:center;color:#7d7d7d;font-size:14px;text-align:center;padding:20px}
+@media(max-width:820px){.proj{grid-template-columns:1fr}.proj:nth-of-type(even) .media{order:0}}
+</style>
+<section id="projetos" class="band">
+  <div class="wrap">
+    <h2 class="big rv">PRO<span class="o">JE</span>TOS</h2>
+
+<style>
+.desk{aspect-ratio:4/3;border-radius:8px;background:linear-gradient(160deg,#dfe5ea,#c9d2da);position:relative;overflow:hidden;border:1px solid #2e2e2e;container-type:inline-size;font-family:'Inter',system-ui,sans-serif}
+.desk .bar{position:absolute;left:0;right:0;bottom:0;height:7%;background:#1f2a33}
+.win{position:absolute;left:5%;top:6%;width:56%;background:#fff;border-radius:1.6cqw;box-shadow:0 2cqw 6cqw rgba(0,0,0,.18);overflow:hidden;color:#1d3446}
+.wh{display:flex;align-items:center;gap:1.6cqw;padding:2.4cqw 3cqw;border-bottom:1px solid #e3e8ec;font-size:2.2cqw;white-space:nowrap}
+.lg{display:grid;place-items:center;width:5.2cqw;height:5.2cqw;border-radius:1cqw;background:#366c8e;color:#fff;font-weight:600;font-size:2.3cqw}
+.wh b{color:#366c8e;font-weight:700;letter-spacing:.02em}.wh em{font-style:normal;color:#6b7f8e}
+.wq{margin:0;background:#366c8e;color:#fff;font:600 3.6cqw/1.1 var(--t);padding:3.4cqw 3cqw 2.6cqw}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:1.8cqw;padding:3cqw}
+.btns span{border-radius:1.4cqw;padding:2.4cqw 1cqw;text-align:center;font-size:2.4cqw;font-weight:600;color:#fff}
+.b1{background:#366c8e}.b2{background:#6b2c91}
+.ws{margin:0;padding:0 3cqw 3cqw;font-size:1.9cqw;color:#6b7f8e}
+.alerts{position:absolute;right:3.5%;bottom:10%;width:44%;display:grid;gap:1.6cqw}
+.al{display:grid;grid-template-columns:auto 1fr;gap:.4cqw 1.8cqw;align-items:center;color:#fff;border-radius:1.4cqw;padding:2.2cqw 2.4cqw;animation:blink 1s steps(2,jump-none) infinite}
+.al svg{width:4cqw;height:4cqw;grid-row:span 2}
+.al small{font-size:1.6cqw;opacity:.85}
+.al b{font:600 2.5cqw/1.15 var(--t)}
+.al u{grid-column:2;justify-self:start;text-decoration:none;font-size:1.6cqw;border:1px solid rgba(255,255,255,.5);border-radius:99px;padding:.3cqw 1.6cqw;margin-top:.6cqw}
+.eco{background:#366c8e;--hi:#5d93b6}.sic{background:#6b2c91;--hi:#9454bd;animation-delay:.5s}
+@keyframes blink{50%{background:var(--hi)}}
+</style>
+    <article class="proj">
+      <div class="rv">
+        <p class="kind">App interna · Invisible Meaning</p>
+        <h3>Avisos de validação</h3>
+        <p><b>O problema.</b> Enquanto alguém está a construir uma newsletter, como a de economia ou a da SIC, o resto da equipa não pode validar notícias desses temas, para não influenciar o trabalho de quem a está a fazer.</p>
+        <p><b>A solução.</b> Quem está a construir a newsletter carrega num botão e aparece em todos os PCs da equipa um aviso no canto do ecrã, como "Não validem para Economia", com som e a piscar, até ser desligado.</p>
+        <div class="tags"><span>Iniciativa própria</span><span>Desenvolvida com IA</span><span>Uso na equipa</span></div>
+      </div>
+      <div class="media" data-par>
+        <div class="desk" role="img" aria-label="Ilustração da app de avisos: painel da Invisible Meaning com os botões Economia e SIC, e dois avisos a piscar no canto do ecrã, Não validem para Economia e Não validem para SIC">
+          <div class="win">
+            <div class="wh"><span class="lg">IM.</span><b>INVISIBLE MEANING</b><em>· Avisos</em></div>
+            <p class="wq">O que não se pode validar?</p>
+            <div class="btns"><span class="b1">Economia</span><span class="b2">SIC</span></div>
+            <p class="ws">Aviso ativo em todos os PCs da equipa</p>
+          </div>
+          <div class="alerts">
+            <div class="al eco"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><small>Invisible Meaning · Aviso</small><b>NÃO VALIDEM PARA ECONOMIA</b><u>Desligar</u></div>
+            <div class="al sic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><small>Invisible Meaning · Aviso</small><b>NÃO VALIDEM PARA SIC</b><u>Desligar</u></div>
+          </div>
+          <div class="bar"></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="rv">
+        <p class="kind">Ferramenta web · Invisible Meaning</p>
+        <h3>Plataforma de acessos aos meios</h3>
+        <p>Junta num só sítio os acessos da equipa aos meios de comunicação: pesquisa-se o meio, copia-se o utilizador e a palavra-passe, e entra-se logo, sem andar à procura.</p>
+        <p><b>Subscrições sob controlo.</b> A plataforma acompanha quando expira cada subscrição e envia um alerta para a renovar antes de acabar.</p>
+        <div class="tags"><span>Iniciativa própria</span><span>Desenvolvida com IA</span><span>Alertas de subscrição</span></div>
+      </div>
+      <div class="media" data-par><div class="shot"><i></i><img src="img/plataforma.jpg" alt="Plataforma de acessos da Invisible Meaning: pesquisa de meios e tabela com Público, Expresso e Jornal de Notícias, com dados de demonstração" loading="lazy"></div></div>
+    </article>
+
+    <article class="proj">
+      <div class="rv">
+        <p class="kind">Freelancer · Men's Fashion by MC</p>
+        <h3>Miguel Carneiro</h3>
+        <p>Giro a comunicação digital da marca de roupa de homem: crio os conteúdos, faço o planeamento editorial e acompanho as métricas para melhorar o desempenho.</p>
+        <p>Desenvolvi também o site da loja e o catálogo digital, com as compras encaminhadas diretamente para o WhatsApp.</p>
+        <div class="tags"><span>Redes sociais</span><span>Site e catálogo</span><span>Planeamento editorial</span></div>
+      </div>
+      <div class="media" data-par><div class="shot"><i></i><img src="img/mc-site.jpg" alt="Página inicial do site Miguel Carneiro, Men's Fashion by MC, com o nome da marca em letras grandes e um modelo a caminhar" loading="lazy"></div></div>
+    </article>
+
+    <article class="proj">
+      <div class="rv">
+        <p class="kind">Projeto pessoal · Instagram</p>
+        <h3>Comunicação desportiva</h3>
+        <p>A página <b>@manuelsoaresnews</b> publica rumores, transferências e opinião sobre futebol e futsal. Os negócios fechados têm uma rubrica própria, "Tinta no papel!".</p>
+        <p>Trato de tudo: acompanhar as notícias, escrever e criar as imagens de cada publicação.</p>
+        <div class="tags"><span>Futebol e futsal</span><span>Mercado de transferências</span><span>Design de publicações</span></div>
+      </div>
+      <div class="media" data-par><div class="shot"><i></i><img src="img/instagram.jpg" alt="Perfil de Instagram manuelsoaresnews, com a grelha de publicações de futebol" loading="lazy"></div></div>
+    </article>
+  </div>
+</section>
+
+<style>
+#faco{background:var(--w);color:#0b0b0b;overflow:hidden;padding-block:clamp(56px,8vw,110px)}
+.row{display:flex;gap:clamp(20px,3vw,48px);white-space:nowrap;font:400 clamp(44px,8vw,120px)/1.25 var(--d);transform:translateX(calc(var(--s,0)*1px))}
+.row span{flex:none}
+.row span:nth-child(even){color:transparent;-webkit-text-stroke:1.5px #0b0b0b}
+.lbl{font-size:14px;color:#555;margin:0 max(5vw,18px) 28px}
+</style>
+<section id="faco" aria-label="O que faço">
+  <p class="lbl">O que faço</p>
+  <div class="row" data-dir="-1"><span>PESQUISA</span><span>VALIDAÇÃO</span><span>MONITORIZAÇÃO</span><span>RELATÓRIOS</span><span>NEWSLETTERS</span><span>PESQUISA</span><span>VALIDAÇÃO</span></div>
+  <div class="row" data-dir="1" style="margin-left:-60vw"><span>REDES SOCIAIS</span><span>VÍDEO</span><span>IMAGEM</span><span>IA APLICADA</span><span>REDES SOCIAIS</span><span>VÍDEO</span><span>IMAGEM</span></div>
+</section>
+
+<style>
+#galeria{background:var(--k)}
+.gtitle{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+.gtitle h2{font:600 clamp(32px,4vw,52px)/1.05 var(--t);letter-spacing:-.02em;margin:0}
+.gtitle p{margin:0;color:var(--g);font-size:15px}
+.track{overflow-x:auto;scrollbar-width:none;cursor:grab;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);touch-action:pan-x pan-y}
+.track::-webkit-scrollbar{display:none}
+.track.drag{cursor:grabbing}.track.drag img{pointer-events:none}
+.track img{user-select:none;-webkit-user-drag:none}
+.belt{display:flex;gap:16px;width:max-content;padding-inline:max(5vw,18px)}
+.belt figure{margin:0;flex:none}.belt img{display:block;height:clamp(260px,32vw,380px);width:auto;border-radius:6px}
+.belt .fr{height:clamp(260px,32vw,380px);aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:#fff;display:block}
+.belt .fr img{width:100%;height:100%;border-radius:0;object-fit:contain}
+.belt .fr .fit{padding:8% 10%}.belt .fr .zoom{object-fit:cover;transform:scale(1.14);object-position:35% 50%}.belt figcaption{font-size:13px;color:var(--g);margin-top:10px}
+</style>
+<section id="galeria" class="band">
+  <div class="wrap gtitle">
+    <h2>Conteúdos</h2>
+    <p>Publicações para a Miguel Carneiro e para o projeto de futebol</p>
+  </div>
+  <div class="track" id="track" tabindex="0" aria-label="Galeria de publicações, desliza para os lados"><div class="belt" id="belt"></div></div>
+</section>
+
+<style>
+#contacto{background:var(--k);border-top:1px solid #222;min-height:90vh;display:flex;flex-direction:column;justify-content:center}
+.end{font:400 clamp(64px,12.5vw,200px)/1.02 var(--d);margin:0 0 clamp(40px,6vw,80px)}
+.end i{display:inline-block;font-style:normal}
+.end .w{display:inline-block;white-space:nowrap}
+.end.on i{animation:up2 .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--n)*35ms)}
+@keyframes up2{from{opacity:0;transform:translateY(60%)}}
+.end .o{color:transparent;-webkit-text-stroke:2px var(--w)}
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:24px 32px;border-top:1px solid #333;padding-top:28px}
+.ct small{display:block;font-size:13px;color:var(--g);margin-bottom:4px}
+.ct div{font-size:17px;overflow-wrap:anywhere}
+.ct a{text-decoration:none;border-bottom:1px solid #666}
+.ct a:hover,.ct a:focus-visible{border-color:var(--w)}
+.ct a.li,.li{display:inline-grid;place-items:center;width:48px;height:48px;border:1.5px solid var(--w);border-radius:10px;color:var(--w);text-decoration:none;transition:background .2s,color .2s}
+.li svg{width:22px;height:22px}.li:hover,.li:focus-visible{background:var(--w);color:#000}
+.li.sm{width:40px;height:40px}.li.sm svg{width:18px;height:18px}
+footer{padding:28px max(5vw,18px);color:#777;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+</style>
+<section id="contacto" class="band">
+  <div class="wrap">
+    <h2 class="end" id="end" aria-label="Vamos trabalhar juntos?">Vamos <span class="o">trabalhar</span><br>juntos?</h2>
+    <div class="ct">
+      <div><small>Email</small><a href="mailto:dmssalgueiro@gmail.com">dmssalgueiro@gmail.com</a></div>
+      <div><small>Telemóvel</small>+351 966 281 880</div>
+      <div><small>LinkedIn</small><a class="li" href="https://www.linkedin.com/in/diogo-salgueiro-8748a4344/" aria-label="Perfil de LinkedIn de Diogo Salgueiro"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.75v5.6h-4v-4.96c0-1.18-.02-2.7-1.7-2.7-1.7 0-1.96 1.28-1.96 2.6v5.06h-4z"/></svg></a></div>
+      <div><small>Localização</small>Sintra, Lisboa</div>
+    </div>
+  </div>
+</section>
+<footer><span>Diogo Salgueiro</span><span>Analista de Media e Informação</span></footer>
+
+<script>
+{
+  const belt = document.getElementById('belt');
+  const posts = [
+    ['fut-scp', 'Publicação Tinta no papel! sobre o Sporting', 'Futebol'],
+    ['mc-cardigan', 'Modelo com casaco de malha da Miguel Carneiro', 'Miguel Carneiro'],
+    ['fut-italia', 'Publicação sobre um jogador do Sporting e a seleção de Itália', 'Futebol'],
+    ['mc-halloween', 'Publicação de Halloween da Miguel Carneiro com um fantasma e o saco da marca', 'Miguel Carneiro'],
+    ['fut-napoli', 'Publicação Tinta no papel! sobre o Napoli Futsal', 'Futsal'],
+    ['mc-catalogo', 'Publicação do catálogo de inverno da Miguel Carneiro ao estilo de uma consola', 'Miguel Carneiro'],
+    ['mc-camisola.jpg', 'Camisola laranja com fecho', 'Miguel Carneiro'],
+    ['mc-cores.png', 'Camisola com fecho em quatro cores', 'Miguel Carneiro'],
+    ['mc-detalhe.jpg', 'Pormenor do padrão do casaco de malha', 'Miguel Carneiro']
+  ];
+  const tile = (hide) => posts.map(([f, alt, tag, fr]) => {
+    const img = '<img' + (fr && fr !== 'plain' ? ' class="' + fr + '"' : '') + ' src="img/' + (f.includes('.') ? f : f + '.jpg') + '" alt="' + (hide ? '' : alt) + '" loading="lazy">';
+    return '<figure' + (hide ? ' aria-hidden="true"' : '') + '>' + (fr ? '<div class="fr">' + img + '</div>' : img) + '<figcaption>' + tag + '</figcaption></figure>';
+  }).join('');
+  belt.innerHTML = tile(false) + tile(true);
+
+  const track = document.getElementById('track');
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  let pos = 0, hold = 0, last = 0, drag = null;
+  const half = () => belt.scrollWidth / 2;
+  const pause = (ms) => { hold = performance.now() + ms; };
+  const loop = (t) => {
+    const dt = last ? Math.min(50, t - last) : 16; last = t;
+    if (!still.matches && !drag && t > hold) {
+      if (Math.abs(track.scrollLeft - pos) > 2) pos = track.scrollLeft;
+      pos += dt * 0.04;
+      if (pos >= half()) pos -= half();
+      track.scrollLeft = pos;
+    }
+    requestAnimationFrame(loop);
+  };
+  requestAnimationFrame(loop);
+  track.addEventListener('scroll', () => {
+    if (track.scrollLeft >= half()) track.scrollLeft -= half();
+  }, {passive: true});
+  track.addEventListener('mouseenter', () => pause(1e9));
+  track.addEventListener('mouseleave', () => pause(800));
+  track.addEventListener('touchstart', () => pause(1e9), {passive: true});
+  track.addEventListener('touchend', () => pause(2500), {passive: true});
+  track.addEventListener('wheel', () => pause(2500), {passive: true});
+  track.addEventListener('focus', () => pause(1e9));
+  track.addEventListener('blur', () => pause(800));
+  track.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      e.preventDefault();
+      track.scrollBy({left: (e.key === 'ArrowRight' ? 1 : -1) * 320, behavior: 'smooth'});
+    }
+  });
+  track.addEventListener('pointerdown', (e) => {
+    if (e.pointerType !== 'mouse') return;
+    drag = {x: e.clientX, s: track.scrollLeft};
+    track.classList.add('drag');
+    track.setPointerCapture(e.pointerId);
+  });
+  track.addEventListener('pointermove', (e) => {
+    if (drag) track.scrollLeft = drag.s - (e.clientX - drag.x);
+  });
+  const stop = () => { if (drag) { drag = null; track.classList.remove('drag'); pause(2500); } };
+  track.addEventListener('pointerup', stop);
+  track.addEventListener('pointercancel', stop);
+
+  const end = document.getElementById('end');
+  let n = 0;
+  const splitIn = (el) => {
+    for (const node of Array.from(el.childNodes)) {
+      if (node.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        for (const part of node.textContent.split(/(\s+)/)) {
+          if (!part) continue;
+          if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); continue; }
+          const w = document.createElement('span');
+          w.className = 'w';
+          w.setAttribute('aria-hidden', 'true');
+          for (const ch of part) {
+            const i = document.createElement('i');
+            i.textContent = ch;
+            i.style.setProperty('--n', n++);
+            w.appendChild(i);
+          }
+          frag.appendChild(w);
+        }
+        node.replaceWith(frag);
+      } else if (node.nodeType === 1 && node.tagName !== 'BR') splitIn(node);
+    }
+  };
+  splitIn(end);
+
+  const io = new IntersectionObserver((es) => {
+    for (const e of es) if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); }
+  }, {threshold: 0.15});
+  document.querySelectorAll('.rv, .end').forEach((el) => io.observe(el));
+
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const hero = document.getElementById('hero');
+  const stage = document.getElementById('stage');
+  const pars = Array.from(document.querySelectorAll('[data-par]'));
+  const rows = Array.from(document.querySelectorAll('.row'));
+  let ticking = false;
+  const draw = () => {
+    ticking = false;
+    const vh = innerHeight;
+    const span = Math.max(1, hero.offsetHeight - vh);
+    const p = reduce.matches ? 0 : Math.min(1, Math.max(0, -hero.getBoundingClientRect().top / span));
+    stage.style.setProperty('--p', p.toFixed(4));
+    for (const el of pars) {
+      const r = el.getBoundingClientRect();
+      const o = reduce.matches ? 0 : ((r.top + r.height / 2) - vh / 2) / vh;
+      el.style.setProperty('--o', Math.max(-1, Math.min(1, o)).toFixed(3));
+    }
+    for (const el of rows) {
+      const r = el.getBoundingClientRect();
+      const s = reduce.matches ? 0 : (vh - r.top) * 0.35 * Number(el.dataset.dir);
+      el.style.setProperty('--s', s.toFixed(1));
+    }
+  };
+  const ask = () => { if (!ticking) { ticking = true; requestAnimationFrame(draw); } };
+  addEventListener('scroll', ask, {passive: true});
+  addEventListener('resize', ask);
+  reduce.addEventListener('change', ask);
+  draw();
+}
+</script>
+</body>
+</html>
